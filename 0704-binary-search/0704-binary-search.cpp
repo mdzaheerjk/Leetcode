@@ -6,7 +6,7 @@ public:
         int i=0,j=n-1;
 
         while(i<=j){
-            int mid=i+(j-1)/2;
+            int mid=i+(j-i)/2;
 
             if (nums[mid]==target){
                 return mid;
