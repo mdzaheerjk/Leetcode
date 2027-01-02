@@ -6,15 +6,15 @@ public:
 
         for (char c :s){
             if (isdigit(c)){
-                int digit=c - '0';
-                if (digit>max1){
+                int digit=c-'0';
+
+                if ( digit>max1){
                     max2=max1;
                     max1=digit;
                 }
-                else if (digit<max1 && digit>max2){
+                else if(digit<max1 && digit>max2){
                     max2=digit;
                 }
-
             }
         }
         return max2;
